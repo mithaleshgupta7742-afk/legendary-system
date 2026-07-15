@@ -1,0 +1,6 @@
+portfolio/
+│── index.html
+│── style.css
+│── images/
+│     ├── hero.jpg
+│     ├── about.jpg
